@@ -1512,9 +1512,9 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0.21133333}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 0.82, y: 1.06}
+    newSize: {x: 0.82, y: 1.06}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -1536,6 +1536,8 @@ MonoBehaviour:
   ballPrefab: {fileID: 7713502786661913582, guid: 8dab74534f95ac4429e1b5a610e7a1c5, type: 3}
   shootInterval: 1
   respawnTime: 5
+  part: 1
+  isDead: 0
   minShootAngle: 240
   maxShootAngle: 300
   bulletSpeed: 5
@@ -1588,12 +1590,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
+  m_Sprite: {fileID: 2469004343187118585, guid: ce6a30faa5769a949807f66bcfd6efe6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.82, y: 1.06}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -5986,8 +5988,8 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0.21133333}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.14, y: 1.08}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -6010,6 +6012,8 @@ MonoBehaviour:
   ballPrefab: {fileID: 7713502786661913582, guid: 8dab74534f95ac4429e1b5a610e7a1c5, type: 3}
   shootInterval: 1
   respawnTime: 5
+  part: 2
+  isDead: 0
   minShootAngle: 240
   maxShootAngle: 300
   bulletSpeed: 5
@@ -6062,7 +6066,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
+  m_Sprite: {fileID: -4856282158116874017, guid: 0bfd0a216bab30447ac3fee1d74fb2b1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6618,11 +6622,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecdf42fcf28af5744a6c6907d338e997, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyRespawn
-  parts:
-  - {fileID: 1956353401}
-  - {fileID: 373281785}
-  - {fileID: 1673243631}
   respawnTime: 5
+  shootInterval: 1
   partsRemaining: 3
 --- !u!1 &1956353401
 GameObject:
@@ -6695,9 +6696,9 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0.21133333}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.14, y: 1.08}
+    newSize: {x: 1.14, y: 1.08}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -6719,6 +6720,8 @@ MonoBehaviour:
   ballPrefab: {fileID: 7713502786661913582, guid: 8dab74534f95ac4429e1b5a610e7a1c5, type: 3}
   shootInterval: 1
   respawnTime: 5
+  part: 0
+  isDead: 0
   minShootAngle: 240
   maxShootAngle: 300
   bulletSpeed: 5
@@ -6771,12 +6774,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
+  m_Sprite: {fileID: 2823179973420222337, guid: def02fd213109e746a803d05c2945077, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1.14, y: 1.08}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
