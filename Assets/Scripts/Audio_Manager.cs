@@ -40,8 +40,4 @@ public class Audio_Manager : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }

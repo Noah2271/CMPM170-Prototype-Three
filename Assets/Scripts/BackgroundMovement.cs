@@ -25,8 +25,4 @@ public class BackgroundMovement : MonoBehaviour
         }
     }
     // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
