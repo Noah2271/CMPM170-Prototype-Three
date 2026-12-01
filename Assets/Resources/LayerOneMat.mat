@@ -44,7 +44,7 @@ Material:
     - _EnableExternalAlpha: 0
     - _ZWrite: 0
     m_Colors:
-    - _Color: {r: 0.5504183, g: 0.8255332, b: 0.8773585, a: 1}
+    - _Color: {r: 0.16353679, g: 0.8625736, b: 0.99056596, a: 1}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

@@ -32,6 +32,7 @@ public class BallBehaviour : MonoBehaviour
             PreservedVerticalVelocity = -PreservedVerticalVelocity;
             this.gameObject.layer = LayerMask.NameToLayer("Kill Ball Layer");
             this.gameObject.GetComponent<SpriteRenderer>().material = DeflectedMaterial;
+            this.gameObject.GetComponent<TrailRenderer>().sharedMaterial = DeflectedMaterial;
             BounceOffPaddle();
         }
         if (other.gameObject.CompareTag("BarrierRight") || other.gameObject.CompareTag("BarrierLeft")) BounceOffWall();
