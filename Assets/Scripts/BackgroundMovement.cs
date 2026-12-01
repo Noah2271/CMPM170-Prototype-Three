@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class BackgroundMovement : MonoBehaviour
@@ -5,7 +6,7 @@ public class BackgroundMovement : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        StartCoroutine(ResetBackground());
     }
 
     
@@ -15,6 +16,14 @@ public class BackgroundMovement : MonoBehaviour
         GameObject.Find("RandomPlanet").transform.Rotate(0f, 0f, 5f * Time.deltaTime);
     }
 
+    IEnumerator ResetBackground()
+    {
+        while (true)
+        {
+            yield return new WaitForSeconds(25f);
+            transform.position = new Vector3(-6.32f, transform.position.y, transform.position.z);
+        }
+    }
     // Update is called once per frame
     void Update()
     {
