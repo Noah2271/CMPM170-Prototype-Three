@@ -24,6 +24,7 @@ public class SideEnemy : MonoBehaviour
     public float fireOffset = 0.5f;
 
     private Audio_Manager audioManager;
+    private UI_Manager UI;
     private SpriteRenderer enemySprite;
     private Collider2D enemyCollider;
     private bool isDead;
@@ -31,6 +32,8 @@ public class SideEnemy : MonoBehaviour
     void Start()
     {
         audioManager = FindAnyObjectByType<Audio_Manager>();
+        UI = GameObject.Find("UI_Manager").GetComponent<UI_Manager>();
+
         enemySprite = GetComponent<SpriteRenderer>();
         enemyCollider = GetComponent<Collider2D>();
 
@@ -80,6 +83,8 @@ public class SideEnemy : MonoBehaviour
             }
 
             SetVisible(false);
+            GameObject explosion = Instantiate(UI.Boom, transform.position, transform.rotation);
+            Destroy(explosion, 0.5f);
             yield return new WaitForSeconds(respawnTime);
         }
     }

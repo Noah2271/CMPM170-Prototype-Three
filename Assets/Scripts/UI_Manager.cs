@@ -1,10 +1,12 @@
+using System.Collections;
+using System.Linq.Expressions;
 using TMPro;
 using UnityEngine;
 
 public class UI_Manager: MonoBehaviour
 {
     public TextMeshProUGUI EndScreenText;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public GameObject Boom;
     void Start()
     {
         

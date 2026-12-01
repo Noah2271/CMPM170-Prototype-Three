@@ -14,6 +14,7 @@ public class EnemyShooter : MonoBehaviour
     public float bulletSpeed = 5f;
 
     private Audio_Manager Audio;
+    private UI_Manager UI;
     private SpriteRenderer enemySprite;
     private Collider2D enemyCollider;
     private bool isDead = false;
@@ -22,6 +23,7 @@ public class EnemyShooter : MonoBehaviour
     {
         // Get the enemy's sprite and collider, along with audio manager
         Audio = GameObject.Find("Audio_Manager").GetComponent<Audio_Manager>();
+        UI = GameObject.Find("UI_Manager").GetComponent<UI_Manager>();
         enemySprite = GetComponent<SpriteRenderer>();
         enemyCollider = GetComponent<Collider2D>();
 
@@ -64,6 +66,8 @@ public class EnemyShooter : MonoBehaviour
         {
             // Start the respawn coroutine
             collision.gameObject.GetComponent<BallBehaviour>().PreservedVerticalVelocity = -collision.gameObject.GetComponent<BallBehaviour>().PreservedVerticalVelocity;
+            GameObject explosion = Instantiate(UI.Boom, transform.position, transform.rotation);
+            Destroy(explosion, 0.5f);
             Audio.PlayEnemyExplode();
             StartCoroutine(Respawn());
         }
