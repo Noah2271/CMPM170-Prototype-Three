@@ -9,6 +9,7 @@ public class LEComponent : MonoBehaviour
     public float respawnTime = 5f;
     public LargeEnemy.part part;
     public bool isDead = false;
+    private UI_Manager UI;
 
     // Controls the spread and speed of enemy bullets
     public float minShootAngle = 240f;
@@ -26,6 +27,7 @@ public class LEComponent : MonoBehaviour
         Audio = GameObject.Find("Audio_Manager").GetComponent<Audio_Manager>();
         enemySprite = GetComponent<SpriteRenderer>();
         enemyCollider = GetComponent<Collider2D>();
+        UI = GameObject.Find("UI_Manager").GetComponent<UI_Manager>();
     }
 
     public void ShootBall()
@@ -66,6 +68,8 @@ public class LEComponent : MonoBehaviour
         {
             collision.gameObject.GetComponent<BallBehaviour>().PreservedVerticalVelocity = -collision.gameObject.GetComponent<BallBehaviour>().PreservedVerticalVelocity;
             Audio.PlayEnemyExplode();
+            GameObject explosion = Instantiate(UI.Boom, transform.position, transform.rotation);
+            Destroy(explosion, 0.5f);
 
             if (part == LargeEnemy.part.CENTER)
             {

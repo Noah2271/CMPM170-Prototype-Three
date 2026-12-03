@@ -152,7 +152,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShooter
   ballPrefab: {fileID: 7713502786661913582, guid: 8dab74534f95ac4429e1b5a610e7a1c5, type: 3}
-  shootInterval: 1
+  shootInterval: 1.2
   respawnTime: 5
   minShootAngle: 210
   maxShootAngle: 330
@@ -6873,8 +6873,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cdc118f549613643a0a29cd244b4863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LargeEnemy
-  respawnTime: 5
-  shootInterval: 0.8
+  respawnTime: 7
+  shootInterval: 1
   partsRemaining: 3
   midAngrySprite: {fileID: 8066105743864355412, guid: 6ae919e7267322945941a65bcf267533, type: 3}
   midNormalSprite: {fileID: 2469004343187118585, guid: 7ba46c4630a1c2d4cb99508f437fbe1b, type: 3}
